@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Porfólio</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Judson:wght@400;700&display=swap" rel="stylesheet">
+    <body>
+        <header>
+                <nav>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#abillities">Abillities</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#contact">Contact</a>
+                    <span class = 'idioma'>ENG/PT</span>
+                </nav>
+        </header>
+        <main>
+            <section id="home" class="section">
+                <div id="home-content">
+                    <img src="images\perfil.jpeg" alt="foto de Gabrielle Novaes" class="fotoperfil">
+                    <h1 class="nome">Gabrielle Novaes</h1>
+                    <h2 class="subtitulo">Student of Systems Analysis and Development</h2>
+                </div>
+            </section>
+
+            <section id="about" class="section">
+                <div class="about">
+                    <h2>About me</h2>
+                    <p>
+                        My name is Gabrielle Novaes Gonçalves, I`m 20 years old and I graduated from Colégio Embraer Juarez Wanderley. 
+                    </p>
+                    <p>Actually, I`m a 3rd semester student of System Analysis and Development at Fatec in São José dos Campos - SP. I chose this field because I believe in the transformative potential of technology and the importance of innovation for the future of businesses and society.</p>
+                    
+                    <a href="documents\Currículo.pdf" target="_blank">
+                        <button class="btn-cv">Download CV</button>
+                    </a>
+                </div>
+            </section>
+            
+            <section id="abillities" class="section">
+                    <h2>My Abillities</h2>
+                    <div class="habilidades">
+                        <div class="hardskills">
+                            <h3>Hard Skills</h3>
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>Python</li>
+                                <li>Java</li>
+                                <li>SQL</li>
+                            </ul>
+                        </div>
+                        <div class="softskills">
+                            <h3>Soft Sills</h3>
+                            <ul>
+                                <li>Communication</li>
+                                <li>Proactivity</li>
+                                <li>Teamwork</li>
+                                <li>Persistence</li>
+                                <li>Adaptability</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                <div class="certificados">
+                    <h2>Certificates</h2>
+                    <ol>
+                        <li>Fundamentals of Graphic Design - Bradesco Foundation;</li>
+                        <li>Fundamentals of Digital Marketing - Senai;</li>
+                        <li>Basic Git Course - Cursa;</li>
+                        <li>IT Essentials 7 - Cisco;</li>
+                        <li>Introduction to Programming with Python - Santander Open Academy;</li>
+                        <li>Data Modeling - Bradesco Foundation;</li>
+                        <li>Implementing Databases - Bradesco Foundation</li>
+                    </ol>
+                </div>
+
+            </section>
+
+            <section id="portfolio" class="section">
+                <h2>Portfolio</h2>
+
+                <div class="projetos">
+                    <div class="projetocard" id="voealto">
+                        <a href="https://drive.google.com/file/d/1zS0aCLUP3NiYvetV92IfDQP3B0cMCFBl/view?usp=drive_link" target="_blank">
+                            <img src="images\voealto.png" alt="Voe Alto">
+                            Voe Alto
+                        </a>
+                    </div>
+                    <div class="projetocard" id="ilumina">
+                        <a href="https://drive.google.com/file/d/13YCuPf5Jx0XC8mLEqIuEqUOHcnMuxUW4/view?usp=drive_link" target="_blank">
+                            <img src="images\ilumina.png" alt="Ilumina">
+                            Ilumina
+                        </a>
+                    </div>
+                    <div class="projetocard" id="siraas">
+                        <a href="https://github.com/Gabrielle0905/SIRAAS" target="_blank">
+                            <img src="images\siraas.png" alt="Siraas">
+                            Siraas
+                        </a>
+                    </div>
+                    <div class="projetocard" id="sphera">
+                        <a href="https://github.com/Minerva2025/Minerva" target="_blank">
+                            <img src="images\sphera.png" alt="Sphera">
+                            Sphera
+                        </a>
+                    </div>
+                    <div class="projetocard" id="planejados">
+                        <a href="https://github.com/Gabrielle0905/Planejados_pela_Fe" target="_blank">
+                            <img src="images\planejados.png" alt="Planejados pela fé">
+                            Planejados pela Fé
+                        </a>
+                    </div>
+                </div>
+                <h4>Click and discover the projects</h4>
+
+                <button class="adicionar">Add new skill(demo)</button>
+                <button class="apagar">Delete project (demo)</button>
+            </section>
+            
+            <section id="contact" class="section">
+                <h2>Contact me</h2>
+                 <div class="icones">
+                    <a href="https://github.com/Gabrielle0905" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/gabrielle-novaes-gon%C3%A7alves-172121224/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:gabriellenovaesgoncalves@gmail.com" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+                </div>
+
+                
+            </section>
+        </main>
+        <footer>
+            <p>©2026, Gabrielle Novaes Gonçalves</p>
+        </footer>
+
+        <div id="modal-add" class="modal">
+            <div class="modal-content">
+            <span class="fechar-modal">&times;</span>
+            <h3>Adicionar Novo Projeto</h3>
+            <form id="form-add-projeto">
+                <input type="text" id="add-nome" placeholder="Nome do Projeto" required>
+                <div class="form-group">
+                    <label for="add-imagem">Imagem do Projeto:</label>
+                    <input type="file" id="add-imagem" accept="image/*" required>
+                </div>
+                <input type="url" id="add-link" placeholder="Link do projeto" required>
+                <button type="submit">Salvar Projeto</button>
+            </form>
+        </div>
+</div>
+        
+        <script src="script.js"></script>
+
+    </body>
+</html>
